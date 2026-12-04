@@ -1,85 +1,122 @@
-<!-- BANNER  -->
-![Blue Geometric Technology MJ](https://user-images.githubusercontent.com/41803168/205963073-106ad797-d19c-4ee1-92d8-603ccbf4093f.png)
+<!-- BANNER -->
+![Mariusz Janowski – SEO, GEO & Web Developer](https://user-images.githubusercontent.com/41803168/205963073-106ad797-d19c-4ee1-92d8-603ccbf4093f.png)
 
-<!--******************////// ABOUT ME //////*************************-->
-
-**My name is Mariusz, and I was born to become a good programmer.**
-
-Although it wasn't immediately obvious to me, the journey that led me to this realization strengthened my character and taught me to persevere in pursuing my goals.
-
-For as long as I can remember, I have been interested in graphic design and computers. This prompted me to study IT, specializing in computer graphics.
-
-After graduation, I worked as a graphic designer, where I continued to develop my skills. After some time, I felt that I could create anything I wanted through graphic design. However, I reached a point where I no longer saw opportunities for further professional growth. I felt like I was only doing it for the money.
-
-I decided to leave that career behind and explore new opportunities in different areas of life. That's how I discovered my new passion for front-end development.
-
-For me, programming offers endless opportunities to discover new things, acquire new skills, and continuously grow. That's why I love what I do.
-
-
-<!--******************////// SOCIAL ICONS //////*************************-->
 <div align="center">
-<a href="https://www.facebook.com/profile.php?id=100014855081623" target="_blank" rel="noreferrer"> <img src="https://user-images.githubusercontent.com/41803168/206858512-4bc95996-e41d-435d-b74e-a6eefd9875eb.png" alt="facebook" width="55px"/> </a>  &nbsp;
-<a href="https://www.instagram.com/sprzedamszkode.pl/" target="_blank" rel="noreferrer"> <img src="https://user-images.githubusercontent.com/41803168/206858514-305a5a9a-9d6a-4e83-b905-79774eab8d1e.png" alt="instagram" width="55px" /> </a>  &nbsp;
-<a href="https://twitter.com/Mariusz56059436" target="_blank" rel="noreferrer"> <img src="https://user-images.githubusercontent.com/41803168/206858518-fed88a56-5bba-476f-82c1-e65eb94d8c0c.png" alt="twitter" width="55px"/> </a>  &nbsp;
+
+<a href="https://adawards.pl">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=SEO+%26+GEO+Specialist+%F0%9F%94%8E;Technical+SEO+%7C+Core+Web+Vitals+%E2%9A%A1;AI+Search+Optimization+(ChatGPT%2C+Gemini%2C+AI+Overviews)+%F0%9F%A4%96;Web+Developer+%7C+WordPress+%7C+React+%F0%9F%92%BB;Marketing+Automation+with+AI+Agents+%E2%9A%99%EF%B8%8F" alt="SEO & GEO Specialist, Technical SEO, Web Developer" />
+</a>
+
+**Mariusz Janowski** · SEO, GEO & Web Developer · Wrocław, Poland 🇵🇱
+<br/>
+<sub>Pozycjonowanie stron i sklepów internetowych · SEO techniczne · widoczność w wyszukiwarkach AI · Wrocław</sub>
+
+<br/>
+
+[![Website](https://img.shields.io/badge/adawards.pl-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adawards.pl)
+[![Agencja Medialna Pro](https://img.shields.io/badge/agencjamedialna.pro-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.agencjamedialna.pro)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Mariusz56059436)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100014855081623)
+![Profile views](https://komarev.com/ghpvc/?username=mariusz1802&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS)
 
 </div>
 
+---
 
+## 👋 About me
 
-<!--******************////// TECHNICAL SKILLS SECTION //////*************************-->
-<h1 style="font-size: 15px"> <img src="https://user-images.githubusercontent.com/41803168/205970539-a2e7ad66-00a7-4e2d-9625-ff315925cfc7.png" width="60px" /> Technical skills </h2>
+I help businesses get found — in **Google** and in **AI answers** (ChatGPT, Gemini, Perplexity, Google AI Overviews).
 
+I started as a **graphic designer**, moved into **front-end development**, and today I combine both with **SEO**: I build fast, well-structured websites and online stores, and I grow their organic traffic and sales.
 
-<h2>Languages</h2>
-<!--********************************** HTML5 -->
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/> </a>
-<!--********************************** CSS -->
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/> </a> 
-<!--********************************** JS  -->
- <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-	
- <h2>Frameworks, Platforms and Libraries </h2>
-<!--********************************** REACT -->
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> &nbsp;
-<!--***************************** BOOTSTRAP -->
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>	</a> &nbsp;
-<!--******************************* GATSBY -->
-<a href="https://www.gatsbyjs.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> &nbsp;
-<!--******************************** SASS -->
-<a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> &nbsp;	
+- 🔎 **SEO & GEO** — keyword strategy, content clusters, on-page and technical SEO, local SEO, E-E-A-T
+- ⚡ **Performance** — Core Web Vitals (LCP, INP, CLS), PageSpeed optimization
+- 🛒 **E-commerce SEO** — WooCommerce, PrestaShop, Shoper: categories, product pages, structured data
+- 📊 **Measurement** — GA4, Google Tag Manager, Consent Mode v2, Search Console, conversion tracking
+- 🤖 **AI automation** — AI agents (Claude Code), n8n workflows, automated SEO audits and reports
+- 🎨 **Design roots** — UI/UX, Figma, Adobe — sites that look good *and* convert
 
+> 🇵🇱 Zajmuję się pozycjonowaniem stron i sklepów internetowych, SEO technicznym, optymalizacją pod wyszukiwarki AI (GEO), wdrożeniami GA4/GTM oraz automatyzacją marketingu z użyciem agentów AI.
 
-<h2>Design</h2>
-<!--*******************************ADOBExD  -->
-<a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="35" height="35"/> </a>  &nbsp;
-<!--****************************** PHOTOSHOP -->
-<a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="35" height="35"/> </a> &nbsp;
-<!--******************************* ILLUSTRATOR -->
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="35" height="35"/> </a>  &nbsp;
+---
 
-	
- <h2>Others</h2>
-<!-*************************************- GIT-->
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
+## 🧰 Tech stack
 
-<br/>
-<br/>
-	
-<!--******************////// CURRENTLY LEARNING //////*************************-->		
-<h1> <img src="https://user-images.githubusercontent.com/41803168/206859782-3c87dec0-5e52-48bb-afff-a863da78391e.png" width="55px" /> Curently learning </h1>
-	
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> &nbsp;
-</a> <a  href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="70px" height="70px" style="padding-top: 30px"/> </a>
-	
+**SEO & Analytics**
 
-<!--******************////// STATS SECTION //////*************************-->	
-<h1> <img src="https://user-images.githubusercontent.com/41803168/206115050-17fdff99-3ace-49a3-a318-0731b10b92f6.png" width="45px" /> Stats </h1>		
-	
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=mariusz1802&show_icons=true&theme=radical)
+![Google Search Console](https://img.shields.io/badge/Search_Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Google Tag Manager](https://img.shields.io/badge/Tag_Manager-246FDB?style=flat-square&logo=googletagmanager&logoColor=white)
+![PageSpeed](https://img.shields.io/badge/PageSpeed_Insights-4285F4?style=flat-square&logo=pagespeedinsights&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
+![Ahrefs](https://img.shields.io/badge/Ahrefs-FF8800?style=flat-square&logo=ahrefs&logoColor=white)
+![Screaming Frog](https://img.shields.io/badge/Screaming_Frog-6AB023?style=flat-square&logo=frog&logoColor=white)
+![Schema.org](https://img.shields.io/badge/Schema.org-3C5A99?style=flat-square&logo=schemadotorg&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
+![Meta](https://img.shields.io/badge/Meta_Ads-0467DF?style=flat-square&logo=meta&logoColor=white)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mariusz1802&layout=compact&theme=radical)](https://github.com/mariusz1802)
-	
-![Snake animation](https://github.com/mariusz1802/mariusz1802/blob/output/github-contribution-grid-snake.svg)
-	
-	
+**CMS & E-commerce**
 
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
+![PrestaShop](https://img.shields.io/badge/PrestaShop-DF0067?style=flat-square&logo=prestashop&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shoper_%2F_Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+
+**Development**
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,gatsby,nodejs,php,laravel,mysql,sass,tailwind,bootstrap,git,github,linux,nginx,vercel&perline=10" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Gatsby, Node.js, PHP, Laravel, MySQL, Sass, Tailwind, Bootstrap, Git, GitHub, Linux, Nginx, Vercel" />
+  </a>
+</p>
+
+**AI & Automation**
+
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+
+**Design**
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd" alt="Figma, Photoshop, Illustrator, Adobe XD" />
+  </a>
+</p>
+
+---
+
+## 🚀 What I'm working on
+
+- 🔭 SEO & GEO for online stores and local service businesses
+- 🤖 AI agents that run SEO audits, content updates and monthly reports
+- 📈 Measurement setups: GA4 + GTM + Consent Mode v2 for every client site
+- 🌱 Currently learning: advanced AI search optimization (LLM visibility) and Next.js
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mariusz1802&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Mariusz Janowski GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariusz1802&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=mariusz1802&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+![Snake animation](https://raw.githubusercontent.com/mariusz1802/mariusz1802/output/github-contribution-grid-snake.svg)
+
+---
+
+<div align="center">
+
+💬 **Need more traffic from Google or AI search?** Let's talk → [adawards.pl](https://adawards.pl)
+
+<sub>SEO · GEO · AEO · Technical SEO · Core Web Vitals · E-commerce SEO · Local SEO · WordPress · WooCommerce · PrestaShop · GA4 · GTM · AI automation · Wrocław · Poland</sub>
+
+</div>
