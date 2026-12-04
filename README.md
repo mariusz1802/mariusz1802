@@ -2,19 +2,18 @@
 ![Blue Geometric Technology MJ](https://user-images.githubusercontent.com/41803168/205963073-106ad797-d19c-4ee1-92d8-603ccbf4093f.png)
 
 <!--******************////// ABOUT ME //////*************************-->
-**My name is Mariusz and I was born to become good programmer.**
-Although it wasn't immediately obvious to me, the path I walked
-to realize this strengthened my character and perseverance in pursuit of goals.
-For as long as I can remember, I liked to deal with graphics and computers.
-This prompted me to study IT, specializing in computer graphics.
-After graduation, I worked as a computer graphic designer and developed my skills there.
-After some time I felt that in graphics I can create anything I want.
-It was a moment when I saw no further development opportunities.
-I felt like I was only doing it for the money. I decided to give up and look for space
-and potential in various areas of life.
-That's how I managed to find a new passion of front-end programming.
-For me, it is a space that has no end in discovering and acquiring skills.
-That's why I love doing it.
+
+**My name is Mariusz, and I was born to become a good programmer.**
+
+Although it wasn't immediately obvious to me, the journey that led me to this realization strengthened my character and taught me to persevere in pursuing my goals.
+
+For as long as I can remember, I have been interested in graphic design and computers. This prompted me to study IT, specializing in computer graphics.
+
+After graduation, I worked as a graphic designer, where I continued to develop my skills. After some time, I felt that I could create anything I wanted through graphic design. However, I reached a point where I no longer saw opportunities for further professional growth. I felt like I was only doing it for the money.
+
+I decided to leave that career behind and explore new opportunities in different areas of life. That's how I discovered my new passion for front-end development.
+
+For me, programming offers endless opportunities to discover new things, acquire new skills, and continuously grow. That's why I love what I do.
 
 
 <!--******************////// SOCIAL ICONS //////*************************-->
