@@ -15,6 +15,7 @@
 
 [![Website](https://img.shields.io/badge/adawards.pl-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adawards.pl)
 [![Agencja Medialna Pro](https://img.shields.io/badge/agencjamedialna.pro-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.agencjamedialna.pro)
+[![Email](https://img.shields.io/badge/mariusz.janowski@yahoo.pl-6001D2?style=for-the-badge&logo=yahoo&logoColor=white)](mailto:mariusz.janowski@yahoo.pl)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Mariusz56059436)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100014855081623)
 ![Profile views](https://komarev.com/ghpvc/?username=mariusz1802&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS)
@@ -115,7 +116,7 @@ I started as a **graphic designer**, moved into **front-end development**, and t
 
 <div align="center">
 
-💬 **Need more traffic from Google or AI search?** Let's talk → [adawards.pl](https://adawards.pl)
+💬 **Need more traffic from Google or AI search?** Let's talk → [mariusz.janowski@yahoo.pl](mailto:mariusz.janowski@yahoo.pl) · [adawards.pl](https://adawards.pl)
 
 <sub>SEO · GEO · AEO · Technical SEO · Core Web Vitals · E-commerce SEO · Local SEO · WordPress · WooCommerce · PrestaShop · GA4 · GTM · AI automation · Wrocław · Poland</sub>
 
