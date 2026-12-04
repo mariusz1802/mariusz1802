@@ -1,5 +1,5 @@
 <!-- BANNER -->
-![Mariusz Janowski – SEO, GEO & Web Developer](https://user-images.githubusercontent.com/41803168/205963073-106ad797-d19c-4ee1-92d8-603ccbf4093f.png)
+![Mariusz Janowski – SEO & GEO Specialist, Web Developer, Wrocław](assets/banner.png)
 
 <div align="center">
 
